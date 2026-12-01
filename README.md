@@ -25,13 +25,13 @@ Object detail pages themselves (CO→CO relationships).
 ## Requirements
 
 - NetBox 4.5.2 – 4.7.99
-- `netbox-custom-objects` **≥ 0.7.0** installed and loaded (`netboxlabs-netbox-custom-objects` on PyPI)
+- `netbox-custom-objects` **≥ 0.7.0** (0.7.x or 1.0.x) installed and loaded (`netboxlabs-netbox-custom-objects` on PyPI)
 
 ## Compatibility
 
 | Plugin version | NetBox version         | `netbox_custom_objects` version              |
 |----------------|------------------------|----------------------------------------------|
-| 3.0.x          | 4.5.2+ / 4.6.x / 4.7.x | **≥ 0.7.0 required**                         |
+| 3.0.x          | 4.5.2+ / 4.6.x / 4.7.x | **≥ 0.7.0 required** (0.7.x, 1.0.x)          |
 | 2.6.x          | 4.5.2+ / 4.6.x / 4.7.x | ≥ 0.6.0 (≥ 0.6.1 on NetBox 4.7), < 0.7.0     |
 | 2.5.x          | 4.5.2+ / 4.6.x         | ≥ 0.6.0                                      |
 | 2.4.x          | 4.5.2+ / 4.6.x         | ≥ 0.5.1                                      |
